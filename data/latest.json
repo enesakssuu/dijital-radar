@@ -1,21 +1,63 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T11:56:59.561Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T11:48:09.225Z",
   "readingTime": "6 dk okuma",
   "hero": {
-    "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
-    "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
+    "title": "Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
+    "summary": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages appeared first on Search Engine Journal .",
     "body": [
-      "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
+      "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages appeared first on Search Engine Journal .",
       "Hisar Hospital tarafında bu gelişme içerik kalitesi, arama görünürlüğü, landing page dönüşümü ve operasyonel otomasyon başlıklarında değerlendirilebilir."
     ],
     "category": "SEO / GEO",
     "sourceName": "Search Engine Journal",
-    "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
-    "publishedAt": "2026-12-24T01:08:15.000Z",
-    "slug": "gemini-app-can-change-google-ads-daily-budgets-google-says-via-sejournal-mattgsouthern"
+    "url": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
+    "publishedAt": "2026-12-25T00:52:47.000Z",
+    "slug": "mueller-8217-s-worry-about-a-new-affiliate-site-single-prompt-pages-via-sejournal-mattgsou"
   },
   "articles": [
+    {
+      "title": "Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
+      "summary": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages appeared first on Search Engine Journal .",
+      "body": [
+        "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages appeared first on Search Engine Journal .",
+        "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
+      ],
+      "category": "SEO / GEO",
+      "sourceName": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
+      "publishedAt": "2026-12-25T00:52:47.000Z",
+      "readingTime": "3 dk",
+      "slug": "mueller-8217-s-worry-about-a-new-affiliate-site-single-prompt-pages-via-sejournal-mattgsou"
+    },
+    {
+      "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
+      "summary": "Google researchers use tuples to examine how a website's relationships can affect the trustworthiness of AI search answers. The post Google Research Uses Tuples To Evaluate Sources In AI Answers appeared first on Search Engine Journal .",
+      "body": [
+        "Google researchers use tuples to examine how a website's relationships can affect the trustworthiness of AI search answers. The post Google Research Uses Tuples To Evaluate Sources In AI Answers appeared first on Search Engine Journal .",
+        "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
+      ],
+      "category": "SEO / GEO",
+      "sourceName": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
+      "publishedAt": "2026-12-24T20:21:41.000Z",
+      "readingTime": "3 dk",
+      "slug": "google-research-uses-tuples-to-evaluate-sources-in-ai-answers-via-sejournal-martinibuster"
+    },
+    {
+      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results via @sejournal, @MattGSouthern",
+      "summary": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs. The post OpenAI Explains How ChatGPT Search Ranks Web Results appeared first on Search Engine Journal .",
+      "body": [
+        "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs. The post OpenAI Explains How ChatGPT Search Ranks Web Results appeared first on Search Engine Journal .",
+        "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
+      ],
+      "category": "SEO / GEO",
+      "sourceName": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
+      "publishedAt": "2026-12-25T02:25:03.000Z",
+      "readingTime": "3 dk",
+      "slug": "openai-explains-how-chatgpt-search-ranks-web-results-via-sejournal-mattgsouthern"
+    },
     {
       "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
       "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
@@ -31,123 +73,81 @@
       "slug": "gemini-app-can-change-google-ads-daily-budgets-google-says-via-sejournal-mattgsouthern"
     },
     {
-      "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
-      "summary": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations. The post Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January appeared first on Search Engine Journal .",
+      "title": "Track Santa On Christmas Eve 2026 (Via NORAD &#038; Google) via @sejournal, @theshelleywalsh",
+      "summary": "Santa is on his way, and you can watch him travel across the globe on a live map. The post Track Santa On Christmas Eve 2026 (Via NORAD &#038; Google) appeared first on Search Engine Journal .",
       "body": [
-        "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations. The post Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January appeared first on Search Engine Journal .",
+        "Santa is on his way, and you can watch him travel across the globe on a live map. The post Track Santa On Christmas Eve 2026 (Via NORAD &#038; Google) appeared first on Search Engine Journal .",
         "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
       ],
       "category": "SEO / GEO",
       "sourceName": "Search Engine Journal",
-      "url": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
-      "publishedAt": "2026-12-23T20:00:43.000Z",
+      "url": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/",
+      "publishedAt": "2026-12-24T18:00:50.000Z",
       "readingTime": "3 dk",
-      "slug": "holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january-via-sejournal-gr"
+      "slug": "track-santa-on-christmas-eve-2026-via-norad-038-google-via-sejournal-theshelleywalsh"
     },
     {
-      "title": "Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out",
-      "summary": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect. The post Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out appeared first on Search Engine Journal .",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
       "body": [
-        "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect. The post Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out appeared first on Search Engine Journal .",
-        "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
-      ],
-      "category": "SEO / GEO",
-      "sourceName": "Search Engine Journal",
-      "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
-      "publishedAt": "2026-12-23T18:00:42.000Z",
-      "readingTime": "3 dk",
-      "slug": "marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out"
-    },
-    {
-      "title": "Dynamic Callouts Can Now Run As Google Ads Headlines via @sejournal, @MattGSouthern",
-      "summary": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you. The post Dynamic Callouts Can Now Run As Google Ads Headlines appeared first on Search Engine Journal .",
-      "body": [
-        "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you. The post Dynamic Callouts Can Now Run As Google Ads Headlines appeared first on Search Engine Journal .",
-        "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
-      ],
-      "category": "SEO / GEO",
-      "sourceName": "Search Engine Journal",
-      "url": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
-      "publishedAt": "2026-12-23T16:30:00.000Z",
-      "readingTime": "3 dk",
-      "slug": "dynamic-callouts-can-now-run-as-google-ads-headlines-via-sejournal-mattgsouthern"
-    },
-    {
-      "title": "Friend’s AI pendant is now $999 per month",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#82",
-      "body": [
-        "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#82",
+        "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
         "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
       ],
       "category": "AI",
       "sourceName": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "publishedAt": "2026-12-23T14:03:21.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "publishedAt": "2026-12-24T18:00:00.000Z",
       "readingTime": "3 dk",
-      "slug": "friend-s-ai-pendant-is-now-999-per-month"
+      "slug": "rabbit-r1-gets-a-rebirth-with-os3-software-overhaul"
     },
     {
-      "title": "Google, yapay zeka arama sonuçlarında yeni reklam modellerini test ediyor",
-      "summary": "Google, yapay zeka destekli arama özellikleri AI Overviews ve AI Mode'da yeni reklam modellerini test ediyor. Şirket, yapay zeka tarafından oluşturulan yanıtların içine ürün görsellerinin sıralandığı ...",
+      "title": "AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints",
+      "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints appeared first on Search Engine Journal .",
       "body": [
-        "Google, yapay zeka destekli arama özellikleri AI Overviews ve AI Mode'da yeni reklam modellerini test ediyor. Şirket, yapay zeka tarafından oluşturulan yanıtların içine ürün görsellerinin sıralandığı ...",
-        "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
-      ],
-      "category": "Dijital Pazarlama",
-      "sourceName": "Webrazzi",
-      "url": "https://webrazzi.com/2026/12/23/google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor/",
-      "publishedAt": "2026-12-23T13:30:00.000Z",
-      "readingTime": "3 dk",
-      "slug": "google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor"
-    },
-    {
-      "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
-      "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Major Brand Accused Of Prompt Injection Over Its AI Agent File appeared first on Search Engine Journal .",
-      "body": [
-        "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Major Brand Accused Of Prompt Injection Over Its AI Agent File appeared first on Search Engine Journal .",
+        "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints appeared first on Search Engine Journal .",
         "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
       ],
       "category": "SEO / GEO",
       "sourceName": "Search Engine Journal",
-      "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
-      "publishedAt": "2026-12-23T23:22:03.000Z",
+      "url": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
+      "publishedAt": "2026-12-24T13:00:44.000Z",
       "readingTime": "3 dk",
-      "slug": "major-brand-accused-of-prompt-injection-over-its-ai-agent-file-via-sejournal-mattgsouthern"
+      "slug": "ai-visibility-without-sentiment-is-missing-the-critical-metric-findings-from-46-621-datapo"
     },
     {
-      "title": "Tüm detaylarıyla OpenAI ajanlarının düğünü",
-      "summary": "Hatırlarsanız geçtiğimiz günlerde OpenAI'ın şirket içinde kullandığı deneysel yapay zeka modeli EIM-1'in beklenmedik davranışlar sergilediğini sizlere aktarmıştık. Şirket, söz konusu olayın ardından b...",
+      "title": "WhatsApp, sohbetlerde kuantum sonrası şifreleme korumasını devreye alıyor",
+      "summary": "WhatsApp, bire bir sohbetlerde uçtan uca şifrelemeyi güçlendirmek için hibrit kuantum sonrası korumayı kullanıma sunmaya başladı. Meta tarafından duyurulan güncelleme, mevcut şifreleme yöntemlerini ge...",
       "body": [
-        "Hatırlarsanız geçtiğimiz günlerde OpenAI'ın şirket içinde kullandığı deneysel yapay zeka modeli EIM-1'in beklenmedik davranışlar sergilediğini sizlere aktarmıştık. Şirket, söz konusu olayın ardından b...",
+        "WhatsApp, bire bir sohbetlerde uçtan uca şifrelemeyi güçlendirmek için hibrit kuantum sonrası korumayı kullanıma sunmaya başladı. Meta tarafından duyurulan güncelleme, mevcut şifreleme yöntemlerini ge...",
         "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
       ],
       "category": "Dijital Pazarlama",
       "sourceName": "Webrazzi",
-      "url": "https://webrazzi.com/2026/12/24/tum-detaylariyla-openai-ajanlarinin-dugunu/",
-      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "url": "https://webrazzi.com/2026/12/25/whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor/",
+      "publishedAt": "2026-12-25T11:30:00.000Z",
       "readingTime": "3 dk",
-      "slug": "tum-detaylariyla-openai-ajanlarinin-dugunu"
+      "slug": "whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor"
     },
     {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on",
+      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "body": [
-        "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on",
+        "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
         "Dijital Radar bu gelişmeyi dijital pazarlama, web tasarım, SEO, AI veya sağlık teknolojileri açısından takip edilmesi gereken başlıklar arasına aldı."
       ],
       "category": "AI",
-      "sourceName": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "publishedAt": "2026-12-24T10:50:37.000Z",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
       "readingTime": "3 dk",
-      "slug": "openai-resumes-testing-model-that-wrote-poetry-and-held-a-wedding"
+      "slug": "in-defense-of-openai-8217-s-anti-capitalist-poet-ai-agents"
     }
   ],
   "highlights": [
-    "SEO / GEO: Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
-    "SEO / GEO: Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
-    "SEO / GEO: Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out",
-    "SEO / GEO: Dynamic Callouts Can Now Run As Google Ads Headlines via @sejournal, @MattGSouthern"
+    "SEO / GEO: Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
+    "SEO / GEO: Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
+    "SEO / GEO: OpenAI Explains How ChatGPT Search Ranks Web Results via @sejournal, @MattGSouthern",
+    "SEO / GEO: Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern"
   ],
   "quickNotes": [
     "AI arama deneyimleri SEO ve içerik stratejisini doğrudan etkiliyor.",
